@@ -8,4 +8,15 @@
 
 SQL `Structured Query Language` is the language used to communicate between the server and the database.
 
+##### SQL Data Types (Most Common)
+
+Type | Data
+--- | ---
+CHARACTER | [Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
+VARCHAR | [Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
+BOOLEAN |[Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
+SMALLINT |[Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
+INTEGER or INT |[Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
+More... |[Discover](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
+ 
 [Go Back](https://github.com/jackmsimo/iExtDB/wiki)
