@@ -19,4 +19,27 @@ SMALLINT |[Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/
 INTEGER or INT |[Read More](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
 More... |[Discover](http://www.cs.toronto.edu/~nn/csc309/guide/pointbase/docs/html/htmlfiles/dev_datatypesandconversionsFIN.html)
  
+##### MySQL Server 
+
+There are a variety of different ways of hosting a MySQL Server, but most popular is using [XAMPP](https://www.apachefriends.org/index.html) or a third party hosting site.
+
+**XAMPP is a completely free, easy to install Apache distribution containing MariaDB, PHP, and Perl. The XAMPP open source package has been set up to be incredibly easy to install and to use.**
+
+Download [XAMPP](https://www.apachefriends.org/index.html) their [Download Page](https://www.apachefriends.org/download.html) and proceed through the installation process.
+
+Once [XAMPP](https://www.apachefriends.org/index.html) is fully installed on your system, you will want to run the application as seen here![here](https://image.prntscr.com/image/9w8ZTuBjR4_fvAviEHdUIA.png)
+
+Once [XAMPP](https://www.apachefriends.org/index.html) is running, you will want to install both the APACHE and MYSQL service, you can do that as seen [here](https://image.prntscr.com/image/sv5bHoOdRVWPxwPfozvyJQ.png)!
+
+`You will need to make sure you have Ports: **3306-3307* **OPEN**. If you're unsure on how to **OPEN** network ports, please refer to [here](https://technet.microsoft.com/en-us/library/ms345310(v=sql.100).aspx).
+
+Once your APACHE and MYSQL service is running and installed properly, you will want to download a MySQL database controlling application. Or alternatively you can use [phpMyAdmin](https://www.phpmyadmin.net/).
+
+**Popular MySQL database controlling applications**
+- [MySQL WorkBench](https://www.mysql.com/products/workbench/)
+- [HeidiSQL](https://www.heidisql.com/)
+- [Navicat](https://www.navicat.com/en/products/navicat-for-mysql)
+- [More...](https://www.slant.co/topics/53/~best-mysql-client-applications-for-windows)
+
+
 [Go Back](https://github.com/jackmsimo/iExtDB/wiki)
