@@ -42,10 +42,10 @@ Once your APACHE and MYSQL service is running and installed properly, you will w
 - [More...](https://www.slant.co/topics/53/~best-mysql-client-applications-for-windows)
 
 Once you've installed your desired application, you will want to connect to you **MySQL Server** in the presented case.
--**Host:** 127.0.0.1 
--**Port:** 3307 
--**User:** Root 
--**Password:** N/A
+- **Host:** 127.0.0.1 
+- **Port:** 3307 
+- **User:** Root 
+- **Password:** N/A
 
 
 [Go Back](https://github.com/jackmsimo/iExtDB/wiki)
