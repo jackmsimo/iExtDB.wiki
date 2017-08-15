@@ -8,3 +8,4 @@ Content| Description
 --- | --- 
 [iExtDB Introduction](https://github.com/jackmsimo/iExtDB/wiki/Introduction) | Introduction on iExtDB
 [iExtDB Setup](https://github.com/jackmsimo/iExtDB/wiki/Setup) | Basic Setup of iExtDB
+[MySQL Database Setup](https://github.com/jackmsimo/iExtDB/wiki/MySQL-Database-Setup) | Basic Setup of iExtDB
