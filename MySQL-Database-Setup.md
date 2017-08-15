@@ -49,4 +49,6 @@ Once you've installed your desired application, you will want to connect to you 
 
 Under your connection details `localhost:3307`, right click and select **Create new** then select **Database**. You will be prompted to type in a desired `database` name and to setup your first table.
 
+Find out more [here](https://dev.mysql.com/doc/refman/5.5/en/creating-tables.html) on how to properly setup your first MySQL Database Table.
+
 [Go Back](https://github.com/jackmsimo/iExtDB/wiki)
