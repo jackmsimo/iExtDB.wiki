@@ -47,5 +47,6 @@ Once you've installed your desired application, you will want to connect to you 
 - **User:** Root 
 - **Password:** N/A
 
+Under your connection details `localhost:3307`, right click and select **Create new** then select **Database**. You will be prompted to type in a desired `database` name and to setup your first table.
 
 [Go Back](https://github.com/jackmsimo/iExtDB/wiki)
